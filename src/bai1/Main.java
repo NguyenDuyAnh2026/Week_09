@@ -8,7 +8,7 @@ public class Main {
         Runnable task = () -> {
             AppConfig config = AppConfig.getInstance();
             System.out.println(Thread.currentThread().getName()
-                    + " -> hashCode = " + config.hashCode());
+                    + " -> hashCode = " + config.hashCode()); //ma dinh danh cua doi tuong
         };
 
         Thread t1 = new Thread(task, "Luong-1");

@@ -2,7 +2,10 @@ package bai1;
 
 public class AppConfig {
 
-    // bien instance duoc danh dau volatile de tranh loi reorder khi khoi tao
+    // bien instance duoc danh dau volatile de tranh loi reorder khi khoi tao:
+    //1. cap phat bo nho
+    //2.chay constructor de gan gia tri(appName,...)
+    //3.gan dia chi vao instance
     private static volatile AppConfig instance;
 
     // cac thuoc tinh cau hinh, dung volatile de cac luong thay gia tri moi nhat
